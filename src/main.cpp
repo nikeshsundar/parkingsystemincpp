@@ -533,8 +533,8 @@ void ParkingLot::updateCounterFromTicket(const std::string& ticketId) {
     }
 
     if (!std::all_of(numberPart.begin(), numberPart.end(), [](unsigned char ch) {
-            return std::isdigit(ch) != 0;
-        })) {
+        return std::isdigit(ch) != 0;
+    })) {
         return;
     }
 
